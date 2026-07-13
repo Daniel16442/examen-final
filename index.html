@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>VentaFácil Online</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>VentaFácil Online</h1></header>
+
+<section>
+  <h2>Catálogo de productos (HU01)</h2>
+  <p>Zapatillas - $120
+    <button onclick="agregarCarrito('Zapatillas')">Agregar al carrito</button>
+  </p>
+  <p>Mochila - $80
+    <button onclick="agregarCarrito('Mochila')">Agregar al carrito</button>
+  </p>
+  <p id="msgCatalogo" class="msg"></p>
+
+  <h3>Pago</h3>
+  <input type="text" id="pagoNombre" placeholder="Nombre completo">
+  <input type="text" id="pagoTarjeta" placeholder="Número de tarjeta">
+  <button onclick="confirmarPago()">Confirmar pago</button>
+  <p id="msgPago" class="msg"></p>
+</section>
+
+<section>
+  <h2>Publicar producto (HU02)</h2>
+  <input type="text" id="prodNombre" placeholder="Nombre del producto">
+  <input type="number" id="prodPrecio" placeholder="Precio">
+  <textarea id="prodDescripcion" placeholder="Descripción"></textarea>
+  <input type="file" id="prodImagen">
+  <button onclick="publicarProducto()">Publicar producto</button>
+  <p id="msgProducto" class="msg"></p>
+</section>
+
+<section>
+  <h2>Control de stock (HU03)</h2>
+  <p>Zapatillas - Stock: <span id="stockActual">10</span></p>
+  <input type="number" id="stockInput" placeholder="Nueva cantidad">
+  <button onclick="actualizarStock()">Actualizar stock</button>
+  <p id="msgStock" class="msg"></p>
+</section>
+
+<section>
+  <h2>Formulario de consultas (HU04)</h2>
+  <input type="text" id="contNombre" placeholder="Nombre">
+  <input type="email" id="contCorreo" placeholder="Correo">
+  <textarea id="contMensaje" placeholder="Mensaje"></textarea>
+  <button onclick="enviarContacto()">Enviar</button>
+  <p id="msgContacto" class="msg"></p>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

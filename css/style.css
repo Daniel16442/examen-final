@@ -1,0 +1,4 @@
+body{ font-family: Arial, sans-serif; margin: 20px; }
+section{ margin-bottom: 20px; }
+input, textarea,button{ display: block; margin: 10px 0; }
+.msg{font-weight: bold;}
